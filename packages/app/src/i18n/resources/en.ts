@@ -2213,6 +2213,9 @@ export const en = {
     archiveFinishedRetry: "Retry ({{failed}}/{{total}})",
   },
   panels: {
+    renderError: {
+      title: "Unable to show this panel",
+    },
     draft: {
       newAgent: "New Agent",
       creatingAgent: "Creating agent",
