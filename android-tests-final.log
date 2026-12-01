@@ -1,0 +1,254 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:compileJava NO-SOURCE
+> Task :gradle-plugin:shared:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:processResources NO-SOURCE
+> Task :gradle-plugin:shared:processResources NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:classes UP-TO-DATE
+> Task :gradle-plugin:shared:classes UP-TO-DATE
+> Task :gradle-plugin:shared:jar UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin-shared:jar UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:settings-plugin:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:classes UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:jar UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-settings-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-autolinking-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-dev-launcher-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-autolinking-plugin:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-dev-launcher-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:processResources UP-TO-DATE
+> Task :expo-dev-launcher-gradle-plugin:processResources UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:classes UP-TO-DATE
+> Task :expo-gradle-plugin:expo-autolinking-plugin:jar UP-TO-DATE
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-module-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:compileKotlin UP-TO-DATE
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:compileJava NO-SOURCE
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-module-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:processResources UP-TO-DATE
+> Task :expo-module-gradle-plugin:processResources UP-TO-DATE
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:classes UP-TO-DATE
+> Task :expo-gradle-plugin:expo-max-sdk-override-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:jar UP-TO-DATE
+> Task :expo-dev-launcher-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :expo-module-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :expo-dev-launcher-gradle-plugin:compileJava NO-SOURCE
+> Task :expo-dev-launcher-gradle-plugin:classes UP-TO-DATE
+> Task :expo-module-gradle-plugin:compileJava NO-SOURCE
+> Task :expo-module-gradle-plugin:classes UP-TO-DATE
+> Task :expo-dev-launcher-gradle-plugin:jar UP-TO-DATE
+> Task :expo-module-gradle-plugin:jar UP-TO-DATE
+
+> Configure project :
+[ExpoRootProject] Using the following versions:
+  - buildTools:  36.0.0
+  - minSdk:      29
+  - compileSdk:  36
+  - targetSdk:   36
+  - ndk:         27.1.12297006
+  - kotlin:      2.1.20
+  - ksp:         2.1.20-2.0.1
+
+> Configure project :app
+ ℹ️  Applying gradle plugin 'expo-max-sdk-override-plugin'
+  [expo-max-sdk-override-plugin] This plugin will find all permissions declared with `android:maxSdkVersion`. If there exists a declaration with the `android:maxSdkVersion` annotation and another one without, the plugin will remove the annotation from the final merged manifest. In order to see a log with the changes run a clean build of the app.
+ ℹ️  Applying gradle plugin 'expo-dev-launcher-gradle-plugin'
+
+> Configure project :expo-modules-core
+Linking react-native-worklets native libs into expo-modules-core build tasks
+task ':react-native-worklets:mergeDebugNativeLibs'
+task ':react-native-worklets:mergeReleaseNativeLibs'
+
+> Configure project :expo
+
+Using expo modules
+  - expo-log-box (57.0.4)
+  - getpaseo-expo-two-way-audio (0.1.0)
+  - expo-constants (57.0.22)
+  - expo-dev-client (57.0.20)
+  - expo-dev-launcher (57.0.21)
+  - expo-dev-menu (57.0.20)
+  - expo-dev-menu-interface (57.0.0)
+  - expo-json-utils (57.0.2)
+  - expo-manifests (57.0.2)
+  - expo-modules-core (57.0.23)
+  - expo-updates-interface (57.0.2)
+  - paseo-diff-prototype (0.1.0)
+  - paseo-display-metrics (0.1.0)
+  - paseo-hardware-keyboard (0.1.0)
+  - paseo-live-updates (0.1.0)
+  - paseo-native-trace (0.1.0)
+  - paseo-press-feedback (0.1.0)
+  - paseo-scroll (0.1.0)
+  - paseo-terminal (0.1.0)
+  - [📦] expo-dom-webview (57.0.1)
+  - [📦] expo-ui (57.0.25)
+  - [📦] expo-application (57.0.3)
+  - [📦] expo-asset (57.0.20)
+  - [📦] expo-audio (57.0.5)
+  - [📦] expo-camera (57.0.6)
+  - [📦] expo-clipboard (57.0.2)
+  - [📦] expo-crypto (57.0.4)
+  - [📦] expo-document-picker (57.0.3)
+  - [📦] expo-file-system (57.0.7)
+  - [📦] expo-font (57.0.4)
+  - [📦] expo-haptics (57.0.3)
+  - [📦] expo-image (57.0.5)
+  - [📦] expo-image-loader (57.0.1)
+  - [📦] expo-image-manipulator (57.0.21)
+  - [📦] expo-image-picker (57.0.20)
+  - [📦] expo-keep-awake (57.0.2)
+  - [📦] expo-linking (57.0.13)
+  - [📦] expo-localization (57.0.2)
+  - [📦] expo-notifications (57.0.23)
+  - [📦] expo-router (57.0.28)
+  - [📦] expo-sharing (57.0.23)
+  - [📦] expo-splash-screen (57.0.10)
+  - [📦] expo-sqlite (57.0.4)
+  - [📦] expo-system-ui (57.0.4)
+
+
+> Configure project :react-native-nitro-modules
+[NitroModules] 🔥 Your app is boosted by nitro modules!
+
+> Configure project :react-native-unistyles
+[NitroModules] 🔥 unistyles is boosted by nitro!
+
+> Configure project :shopify_react-native-skia
+react-native-skia: SK_GRAPHITE: false
+react-native-skia: Skia libs: <checkout>/packages/app/node_modules/@shopify/react-native-skia/android/../libs/android
+react-native-skia: node_modules/ found at: <checkout>/node_modules
+react-native-skia: RN Version: 86 / 0.86.3
+react-native-skia: isSourceBuild: false
+react-native-skia: PrebuiltDir: <checkout>/packages/app/node_modules/@shopify/react-native-skia/android/build/react-native-0*/jni
+react-native-skia: buildType: debug
+react-native-skia: buildDir: <checkout>/packages/app/node_modules/@shopify/react-native-skia/android/build
+react-native-skia: node_modules: <checkout>/node_modules
+react-native-skia: Enable Prefab: true
+react-native-skia: aar state post 70, do nothing
+Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+
+> Task :expo-modules-core:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-modules-core:preBuild UP-TO-DATE
+> Task :expo-modules-core:preDebugBuild UP-TO-DATE
+> Task :expo-modules-core:generateDebugBuildConfig UP-TO-DATE
+> Task :expo-modules-core:generateDebugResValues UP-TO-DATE
+> Task :expo-modules-core:generateDebugResources UP-TO-DATE
+> Task :expo-modules-core:packageDebugResources UP-TO-DATE
+> Task :expo-modules-core:parseDebugLocalResources UP-TO-DATE
+> Task :expo-modules-core:generateDebugRFile UP-TO-DATE
+> Task :react-native-worklets:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :react-native-worklets:assertMinimalReactNativeVersionTask
+> Task :react-native-worklets:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-worklets:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-worklets:prepareWorkletsHeadersForPrefabs UP-TO-DATE
+> Task :react-native-worklets:preBuild
+> Task :react-native-worklets:preDebugBuild
+> Task :react-native-worklets:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-worklets:generateDebugResValues UP-TO-DATE
+> Task :react-native-worklets:generateDebugResources UP-TO-DATE
+> Task :react-native-worklets:packageDebugResources UP-TO-DATE
+> Task :react-native-worklets:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-worklets:generateDebugRFile UP-TO-DATE
+> Task :react-native-worklets:compileDebugKotlin UP-TO-DATE
+> Task :react-native-worklets:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-worklets:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-worklets:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :expo-modules-core:compileDebugKotlin UP-TO-DATE
+> Task :expo-modules-core:javaPreCompileDebug UP-TO-DATE
+> Task :expo-modules-core:compileDebugJavaWithJavac UP-TO-DATE
+> Task :expo-modules-core:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :expo-modules-core:processDebugJavaRes UP-TO-DATE
+> Task :expo-modules-core:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :paseo-live-updates:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :paseo-live-updates:preBuild UP-TO-DATE
+> Task :paseo-live-updates:preDebugBuild UP-TO-DATE
+> Task :paseo-live-updates:generateDebugBuildConfig UP-TO-DATE
+> Task :paseo-live-updates:generateDebugResValues UP-TO-DATE
+> Task :paseo-live-updates:generateDebugResources UP-TO-DATE
+> Task :paseo-live-updates:packageDebugResources UP-TO-DATE
+> Task :paseo-live-updates:parseDebugLocalResources UP-TO-DATE
+> Task :paseo-live-updates:generateDebugRFile UP-TO-DATE
+> Task :paseo-live-updates:compileDebugKotlin UP-TO-DATE
+> Task :paseo-live-updates:javaPreCompileDebug UP-TO-DATE
+> Task :paseo-live-updates:compileDebugJavaWithJavac UP-TO-DATE
+> Task :paseo-live-updates:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :paseo-live-updates:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :expo-modules-core:compileDebugLibraryResources UP-TO-DATE
+> Task :expo-modules-core:writeDebugAarMetadata UP-TO-DATE
+> Task :paseo-live-updates:preDebugUnitTestBuild UP-TO-DATE
+> Task :paseo-live-updates:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-worklets:writeDebugAarMetadata UP-TO-DATE
+> Task :paseo-live-updates:checkDebugUnitTestAarMetadata UP-TO-DATE
+> Task :paseo-live-updates:compileDebugLibraryResources UP-TO-DATE
+> Task :paseo-live-updates:generateDebugUnitTestResValues UP-TO-DATE
+> Task :paseo-live-updates:mapDebugUnitTestSourceSetPaths UP-TO-DATE
+> Task :paseo-live-updates:generateDebugUnitTestResources UP-TO-DATE
+> Task :paseo-live-updates:mergeDebugUnitTestResources UP-TO-DATE
+> Task :expo-modules-core:extractDeepLinksDebug UP-TO-DATE
+> Task :expo-modules-core:processDebugManifest UP-TO-DATE
+> Task :paseo-live-updates:extractDeepLinksDebug UP-TO-DATE
+> Task :paseo-live-updates:processDebugManifest UP-TO-DATE
+> Task :react-native-worklets:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-worklets:processDebugManifest UP-TO-DATE
+> Task :paseo-live-updates:processDebugUnitTestManifest UP-TO-DATE
+> Task :react-native-worklets:compileDebugLibraryResources UP-TO-DATE
+> Task :paseo-live-updates:processDebugUnitTestResources UP-TO-DATE
+> Task :paseo-live-updates:compileDebugUnitTestKotlin UP-TO-DATE
+> Task :paseo-live-updates:javaPreCompileDebugUnitTest UP-TO-DATE
+> Task :paseo-live-updates:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :expo-modules-core:mergeDebugShaders UP-TO-DATE
+> Task :expo-modules-core:compileDebugShaders NO-SOURCE
+> Task :expo-modules-core:generateDebugAssets UP-TO-DATE
+> Task :expo-modules-core:mergeDebugAssets UP-TO-DATE
+> Task :paseo-live-updates:generateDebugUnitTestAssets UP-TO-DATE
+> Task :paseo-live-updates:mergeDebugShaders UP-TO-DATE
+> Task :paseo-live-updates:compileDebugShaders NO-SOURCE
+> Task :paseo-live-updates:generateDebugAssets UP-TO-DATE
+> Task :paseo-live-updates:mergeDebugAssets UP-TO-DATE
+> Task :react-native-worklets:mergeDebugShaders UP-TO-DATE
+> Task :react-native-worklets:compileDebugShaders NO-SOURCE
+> Task :react-native-worklets:generateDebugAssets UP-TO-DATE
+> Task :react-native-worklets:mergeDebugAssets UP-TO-DATE
+> Task :paseo-live-updates:mergeDebugUnitTestAssets UP-TO-DATE
+> Task :paseo-live-updates:packageDebugUnitTestForUnitTest UP-TO-DATE
+> Task :paseo-live-updates:generateDebugUnitTestConfig UP-TO-DATE
+> Task :paseo-live-updates:processDebugJavaRes UP-TO-DATE
+> Task :paseo-live-updates:processDebugUnitTestJavaRes UP-TO-DATE
+> Task :react-native-worklets:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :react-native-worklets:processDebugJavaRes UP-TO-DATE
+> Task :paseo-live-updates:testDebugUnitTest
+
+[Incubating] Problems report is available at: file://<checkout>/packages/app/android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 24s
+104 actionable tasks: 2 executed, 102 up-to-date

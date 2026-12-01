@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-01",
+  "evidenceType": "user-reported, standalone prototype only",
+  "deviceAsReported": "真我 gpt5pro",
+  "system": "Android 16 / realme UI 7.0",
+  "quote": "验证包在我的真我手机顶端中央显示了小灵动岛，状态也能更新",
+  "translation": "The validation APK displayed a small island at the top center of my realme phone, and the status updated.",
+  "applicationId": "sh.paseo.islandcheck",
+  "apkSha256": "b3250e13eb23d35ea1a8ff531dc19b51afb27f66b52ef6122a9c8f4280bc1929",
+  "fullPaseoFlowVerified": false
+}

@@ -1,0 +1,9 @@
+apply plugin: 'com.android.application'
+apply plugin: 'org.jetbrains.kotlin.android'
+android {
+ namespace 'sh.paseo.islandcheck'
+ compileSdk 36
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+ kotlinOptions { jvmTarget = '17' }
+ defaultConfig { applicationId 'sh.paseo.islandcheck'; minSdk 36; targetSdk 36; versionCode 1; versionName '0.1-test' }
+}

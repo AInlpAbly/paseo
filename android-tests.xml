@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="sh.paseo.liveupdates.LiveUpdateServiceTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-01T11:47:50.630Z" hostname="<test-host>" time="6.571">
+  <properties/>
+  <testcase name="channelIsQuietButNotMinimumImportance" classname="sh.paseo.liveupdates.LiveUpdateServiceTest" time="3.492"/>
+  <testcase name="stopActionEndsFollowing" classname="sh.paseo.liveupdates.LiveUpdateServiceTest" time="0.021"/>
+  <testcase name="changesToStaleWithoutPromotingWhenUpdatesStop" classname="sh.paseo.liveupdates.LiveUpdateServiceTest" time="0.013"/>
+  <testcase name="buildsAnOngoingNotificationWithPromotionAndCompactStatus" classname="sh.paseo.liveupdates.LiveUpdateServiceTest" time="0.009"/>
+  <testcase name="revokingNotificationPermissionStopsFollowing" classname="sh.paseo.liveupdates.LiveUpdateServiceTest" time="0.011"/>
+  <testcase name="tapTargetsTheAppAndExactAgent" classname="sh.paseo.liveupdates.LiveUpdateServiceTest" time="0.007"/>
+  <testcase name="aStartDeliveredAfterCancellationDoesNotResurrectFollowing" classname="sh.paseo.liveupdates.LiveUpdateServiceTest" time="0.008"/>
+  <testcase name="aCanceledStartDoesNotReplaceTheCurrentTask" classname="sh.paseo.liveupdates.LiveUpdateServiceTest" time="0.008"/>
+  <testcase name="anOldUpdateOrDismissalCannotAffectTheFollowedTask" classname="sh.paseo.liveupdates.LiveUpdateServiceTest" time="0.006"/>
+  <testcase name="expiryStopsTheServiceWithoutWaitingForJavascript" classname="sh.paseo.liveupdates.LiveUpdateServiceTest" time="0.007"/>
+  <testcase name="android16CarriesTheCompactStatusText" classname="sh.paseo.liveupdates.LiveUpdateServiceTest" time="2.789"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
