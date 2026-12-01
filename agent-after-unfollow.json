@@ -1,0 +1,5 @@
+{
+  "agentId": "0a580535-041a-4af9-822c-d3964f000439",
+  "status": "running",
+  "check": "Agent remains running after stopping Live Updates"
+}

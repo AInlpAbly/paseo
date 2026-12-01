@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Full ARM64 release assembly and emulator installation",
+    "status": "passed",
+    "message": "Final revision 79c6beaf6d712f352f1319d87507d3e447f1c478"
+  },
+  {
+    "name": "Follow through the actual app menu and Expo bridge",
+    "status": "passed",
+    "message": "Menu closes after successful following; service posts PROMOTED_ONGOING."
+  },
+  {
+    "name": "Background input-to-working status update",
+    "status": "passed",
+    "message": "Real daemon protocol with repository fake-agent fixture; Input changed to Busy while app stayed on Home."
+  },
+  {
+    "name": "Stop following preserves running task",
+    "status": "passed",
+    "message": "Notification removed; separate client confirmed agent status remains running."
+  },
+  {
+    "name": "Archiving followed task removes activity",
+    "status": "passed",
+    "message": "Notification removed after daemon archive update."
+  },
+  {
+    "name": "Notification drawer tap opens exact host/agent Activity",
+    "status": "passed",
+    "message": "Checked on bridge-fix revision fb77839. Final revision additionally dismisses menus on success."
+  },
+  {
+    "name": "Full app on realme / real model provider / long Doze run",
+    "status": "skipped",
+    "message": "Realme confirmation applies to standalone prototype only; runtime tasks here use a fixture."
+  },
+  {
+    "name": "Natural turn completion on device",
+    "status": "skipped",
+    "message": "Completion is covered by controller tests. Device removal check used archiving."
+  },
+  {
+    "name": "Cold notification tap and compact popover body tap",
+    "status": "skipped",
+    "message": "Drawer tap and Activity intent checked; compact popover body tap did not establish navigation during this run."
+  }
+]

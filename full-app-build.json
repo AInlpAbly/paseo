@@ -1,0 +1,10 @@
+{
+  "commit": "79c6beaf6d712f352f1319d87507d3e447f1c478",
+  "base": "1969fb3",
+  "package": "sh.paseo.debug",
+  "variant": "development app ID, release assembly",
+  "version": "0.18.2",
+  "sha256": "4c9487c45698679b2c667228d58c826f867caff6188ad098073276338e9ac1e1",
+  "pullRequest": "https://github.com/getpaseo/paseo/pull/11596",
+  "realmeFullAppVerified": false
+}

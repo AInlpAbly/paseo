@@ -1,8 +1,8 @@
 # Android Live Updates QA, 2026-12-01
 
-Implementation revision: `ee448ea94a4343771c3e52dceaa374bbd6e11458`. Base: `1969fb3`, Paseo 0.18.2.
+Latest implementation revision: `79c6beaf6d712f352f1319d87507d3e447f1c478`. Initial controller/service checks were run at `ee448ea94a4343771c3e52dceaa374bbd6e11458`; native tests were rerun after the bridge fix and menu checks after the final UI change. Base: `1969fb3`, Paseo 0.18.2.
 
-This evidence branch is separate from the proposed app change. It contains automated results, emulator screenshots from an isolated native service test app, and a user report about a separate notification prototype. Neither prototype is the full Paseo app.
+This evidence branch is separate from the proposed app change. It contains automated results, emulator screenshots from an isolated native service test app, and a user report about a separate notification prototype. Neither prototype is the full Paseo app. A later full-app emulator run is documented separately below.
 
 ## User device result
 
@@ -41,15 +41,44 @@ An isolated app, `sh.paseo.liveupdates.qa`, compiled a copy of the service and d
 
 ![Isolated native-service app: expanded activity](chip-expanded.png)
 
+## Full app emulator verification
+
+The complete ARM64 release APK with the development package ID `sh.paseo.debug` built and installed successfully. [Build revision and APK SHA-256](full-app-build.json), [final build log](full-apk-final-build.log), [installation](full-app-final-install.log), and [runtime results](runtime-results.json).
+
+The first full-app run exposed an Expo bridge error that service-only tests missed: the start lambda returned Android `ComponentName`, which Expo could not convert. Commit `fb77839` explicitly returns `Unit`. Native tests passed again in [this JUnit report](android-tests-after-bridge-fix.xml). Commit `79c6bea` closes both menus after a successful action while retaining errors in the menu; the final APK and screenshots below include both fixes.
+
+An isolated daemon listened on an OS-allocated loopback port with the repository's fake-agent fixture. No production daemon or external model was used. The phone app used its ordinary direct connection, menu, Expo bridge, host client, and native notification code.
+
+Steps exercised:
+
+1. Installed the complete APK, connected the isolated host, accepted the Android notification permission prompt, and opened a running task.
+2. Used Workspace tabs → task menu → Follow in Live Updates. After the fixes it posted a promoted ongoing notification, closed the menus, and displayed a compact status chip after returning Home.
+3. Left the app in the background. The status remained current beyond the native stale deadline.
+4. Selected Stop following in the notification. The activity disappeared, and a separate daemon client confirmed the agent was still `running`: [result](agent-after-unfollow.json).
+5. On the final revision, followed a second task with a real daemon permission request from the test fixture. The Home screen displayed `Input`. Accepted that permission through another daemon client while the app remained on Home; the chip changed to `Busy`: [daemon state transition](permission-transition.json), [input notification](notification-input.txt), [resumed notification](notification-resumed.txt).
+6. Archived the followed fixture task through the daemon. The activity disappeared: [active notification section after archive](notification-ended.txt).
+7. A tap on the notification in the drawer opened the explicit Paseo Activity with the exact host/agent URI. This was checked at `fb77839`; menu dismissal was subsequently verified on `79c6bea`. A cold notification tap was not exercised. Tapping the temporary compact-chip popover did not establish navigation in this run, so no successful popover-body-tap claim is made.
+
+![Final app: follow action in the task menu](full-app-menu-final.png)
+
+![Final app: menus close after following succeeds](full-app-menu-dismissed.png)
+
+![Final app on Home: waiting for input](full-app-home-input.png)
+
+![Same task after remote approval, app still on Home](full-app-home-resumed.png)
+
+![After archiving the followed task](full-app-home-ended.png)
+
+Final UI checks: [3 menu tests passed](menu-tests-final.json), [typecheck](typecheck-final-menu.log), [lint](lint-final-menu.json), [format](format-final-menu.log). Earlier unchanged controller and translation suites remain at 56 passed.
+
 ## Remaining acceptance
 
-- Full Paseo task-menu interaction, permission prompt, bridge, and real daemon updates on a device.
-- Realme central capsule driven by a real Paseo task, including completion.
-- Warm and cold notification deep links and workspace moves.
+- Full Paseo on the realme phone: central capsule with a real provider, plus ordinary natural task completion. The successful realme result above concerns only the separate prototype.
+- Cold notification taps, compact popover body taps, and workspace moves.
 - Long background runs, Doze/OEM restrictions, offline recovery, process death, and multiple hosts.
 - Visual regression checks of the shared menu wrapper on iOS, web, and desktop.
 - Android foreground service `specialUse` distribution review.
 
-The PR is a draft while these gaps remain. No claim of identical placement on all Android phones is made.
+The PR remains a draft while these gaps remain. No claim of identical placement on all Android phones is made.
 
-Only local checkout/home paths and the test machine hostname were redacted from published text logs. Test outcomes are unchanged.
+Local checkout/home paths and the test machine hostname were redacted from published text logs. Test outcomes are unchanged. Notification dumps are limited to the active-notification section, excluding unrelated device settings.
