@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="sh.paseo.liveupdates.FollowTaskTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-01T13:38:58.487Z" hostname="Alberts-MacBook-Pro.local" time="0.018">
+  <properties/>
+  <testcase name="cancellationBeforeServiceDeliveryReleasesTheTask" classname="sh.paseo.liveupdates.FollowTaskTest" time="0.002"/>
+  <testcase name="failedAcquisitionDoesNotLeaveThePreviousTaskRunning" classname="sh.paseo.liveupdates.FollowTaskTest" time="0.005"/>
+  <testcase name="replacementReleasesTheOldTaskAndIgnoresItsLateStop" classname="sh.paseo.liveupdates.FollowTaskTest" time="0.006"/>
+  <testcase name="stopReleasesOnlyTheMatchingTaskOnce" classname="sh.paseo.liveupdates.FollowTaskTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

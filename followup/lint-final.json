@@ -1,0 +1,11 @@
+
+> paseo@0.18.2 lint
+> oxlint --format json
+
+{ "diagnostics": [],
+              "number_of_files": 6217,
+              "number_of_rules": 177,
+              "threads_count": 12,
+              "start_time": 2.407528375
+            }
+            

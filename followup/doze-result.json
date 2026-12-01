@@ -1,0 +1,5 @@
+{
+  "name": "Forced Doze sample and recovery",
+  "status": "passed",
+  "message": "40-second forced deep idle; no stale promoted notification; following current after unforce; natural completion then removes it. This does not establish OEM battery behavior."
+}

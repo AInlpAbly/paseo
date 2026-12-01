@@ -1,0 +1,5 @@
+{
+  "name": "Real Codex task lifecycle and switching hosts",
+  "status": "passed",
+  "message": "Replaced a followed task on the fixture host with a real Codex task on a second isolated host. Only the new task was displayed. Codex ran sleep 45 and replied LIVE_UPDATES_OK; idle state removed the activity while app stayed on Home."
+}

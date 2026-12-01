@@ -1,0 +1,3 @@
+  mForceIdle=true
+  mScreenOn=true
+  mState=IDLE mLightState=OVERRIDE

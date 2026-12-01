@@ -1,0 +1,11 @@
+{
+  "revision": "5238e31512a52c32de899d1b00846029b216f15c",
+  "version": "0.18.2",
+  "package": "sh.paseo.debug",
+  "variant": "development package, release assembly",
+  "architecture": "arm64-v8a",
+  "sha256": "4340213b0f510854cb9a437e6141cc175f6d7facbeab968d9977659d48c8f62c",
+  "apk": "paseo-live-updates-5238e31-arm64.apk",
+  "signedWith": "local debug key",
+  "qaDevice": "Android 16.1 emulator; user realme prototype is separate"
+}

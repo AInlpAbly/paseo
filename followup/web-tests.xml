@@ -1,0 +1,12 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="62.0442">
+<testsuite name="workspace-tab-switcher-rename.spec.ts" timestamp="2026-12-01T13:42:15.042Z" hostname="browser" tests="1" failures="0" skipped="0" time="8.654" errors="0">
+<testcase name="Workspace session rename (compact tab switcher) › renames an agent session from the switcher&apos;s per-session actions sheet" classname="workspace-tab-switcher-rename.spec.ts" time="8.654">
+<system-out>
+<![CDATA[[e2e] Worker 0 daemon started on port 65400, home: /var/folders/gk/kmzydrp10y50kj4r84x149300000gn/T/paseo-e2e-worker-0-hiw1aX
+
+[[ATTACHMENT|web-results/workspace-tab-switcher-ren-9f3eb-s-per-session-actions-sheet-browser/video.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

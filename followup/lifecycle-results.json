@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Popover tap reopens the backgrounded activity",
+    "status": "passed"
+  },
+  {
+    "name": "Popover Stop following removes the activity and leaves task running",
+    "status": "passed"
+  },
+  {
+    "name": "Notification permission revocation removes following",
+    "status": "passed"
+  },
+  {
+    "name": "Process stop removes following; cold deep link opens without restoring it",
+    "status": "passed"
+  },
+  {
+    "name": "Prolonged loss expires following and reconnect does not resurrect it",
+    "status": "passed"
+  }
+]
