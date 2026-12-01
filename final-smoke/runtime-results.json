@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Task completes during notification permission dialog",
+    "status": "passed",
+    "message": "Denied initial host permission, followed a running task, kept the runtime dialog open while the daemon completed the task, granted permission. App retained the task menu with \u201cThis task is no longer running.\u201d and no Live Updates notification was posted."
+  },
+  {
+    "name": "Background offline recovery",
+    "status": "passed",
+    "message": "42-second daemon stall caused stale/unpromoted state; recovered promotion after daemon resumed without foregrounding the app."
+  },
+  {
+    "name": "Natural completion after background reconnect",
+    "status": "passed",
+    "message": "After the final build recovered on Home, the daemon completed the followed task; its Live Updates notification disappeared without foregrounding the app."
+  },
+  {
+    "name": "Transport timeout shows safe error and permits retry",
+    "status": "passed",
+    "message": "Paused the isolated daemon before Follow. Visually verified the screenshot displays \u201cCould not follow this task. Open Paseo and try again.\u201d in the menu. UIAutomator could not obtain idle state, so the text assertion was not used. Resumed the daemon and retried from the same menu; asserted the feature notification is promoted."
+  }
+]

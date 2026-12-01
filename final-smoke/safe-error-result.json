@@ -1,0 +1,5 @@
+{
+  "name": "Transport timeout shows safe error and permits retry",
+  "status": "passed",
+  "message": "Paused the isolated daemon before Follow. Visually verified the screenshot displays \u201cCould not follow this task. Open Paseo and try again.\u201d in the menu. UIAutomator could not obtain idle state, so the text assertion was not used. Resumed the daemon and retried from the same menu; asserted the feature notification is promoted."
+}

@@ -1,6 +1,19 @@
 # Android Live Updates QA, 2026-12-01
 
-Implementation revision: `5238e31512a52c32de899d1b00846029b216f15c`, Paseo 0.18.2. This branch contains QA evidence separately from the feature PR. [Build identity and APK SHA-256](followup/build.json).
+Latest implementation revision: `b6b0bb9e306fd00070232ce9240af935481b085c`, Paseo 0.18.2. This branch contains QA evidence separately from the feature PR. [Latest build identity and APK SHA-256](final-smoke/build.json). Earlier extensive runtime evidence under `followup/` was recorded at `5238e31`; the final checks below were recorded after the main merge and review fixes.
+
+## Final revision after review
+
+`b6b0bb9` addresses all three review findings: permission preparation precedes the authoritative task fetch; typed errors select translated UI text and unknown failures use safe fallback text; stop/expiry/replacement tests have unconditional assertions. [Review status](final-smoke/review.json).
+
+- Controller: **27 passed**, [report](final-smoke/tests.json). Root [typecheck](final-smoke/typecheck.log), [lint](final-smoke/lint.json), [format](final-smoke/format.log), and [commit hooks](final-smoke/commit.log) passed.
+- Complete final-revision APK [build](final-smoke/apk-review-build.log), [install](final-smoke/install.log), and [signature verification](final-smoke/signature.log) passed.
+- Permission race: deny the host's initial notification prompt, follow a running task, leave its new notification permission dialog open, complete the task through the isolated daemon, verify it is idle, then grant permission. The menu shows “This task is no longer running.” and no Live Update is posted. [Recording](final-smoke/permission-review.mp4), [result](final-smoke/permission-result.json), [daemon status before grant](final-smoke/completed-before-grant.json), [notification absence](final-smoke/permission-completed-no-notification.txt).
+- Repeat the 42-second daemon stall while the app stays on Home: stale promotion is removed and restored after reconnect. [Result](final-smoke/reconnect-result.json), [script](final-smoke/reconnect.py). Finish the task afterward: the notification disappears without foregrounding the app. [Result](final-smoke/completion-result.json).
+
+- A transport timeout retains safe, translated recovery text in the task menu; retry after reconnection succeeds. The screenshot was visually checked because UIAutomator could not obtain idle state. [Result](final-smoke/safe-error-result.json), [visible error](final-smoke/safe-timeout-error.png), [successful retry](final-smoke/safe-timeout-retry.txt).
+
+![Task completed while permission dialog was open](final-smoke/permission-completed-result.png)
 
 ## Device result and scope
 
@@ -76,4 +89,4 @@ The two `*.local.ts` daemon scripts must be temporarily placed under `packages/s
 
 An existing agent moving between workspaces has not been exercised; the notification uses the unchanged host/agent deep-link contract, with no workspace baked into the URL. Long real-world OEM battery behavior remains device-dependent. Play `specialUse` declaration/review is a publisher release requirement. These compatibility and release limits are recorded; no further requester actions are being awaited before review.
 
-Published text logs redact local checkout/home paths and the machine hostname. Notification excerpts include only this feature's active notification, omitting unrelated device settings. Previous prototype and full-app logs remain for provenance; the latest checks are under `followup/`.
+Published text logs redact local checkout/home paths and the machine hostname. Notification excerpts include only this feature's active notification, omitting unrelated device settings. Previous prototype and full-app logs remain for provenance; the latest checks are under `final-smoke/`, and the broader runtime scenarios remain under `followup/`.

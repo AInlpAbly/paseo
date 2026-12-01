@@ -1,0 +1,5 @@
+{
+  "name": "Natural completion after background reconnect",
+  "status": "passed",
+  "message": "After the final build recovered on Home, the daemon completed the followed task; its Live Updates notification disappeared without foregrounding the app."
+}

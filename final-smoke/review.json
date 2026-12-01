@@ -1,0 +1,33 @@
+{
+  "revision": "b6b0bb9e306fd00070232ce9240af935481b085c",
+  "check": [
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-01T14:53:49Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://app.greptile.com/-/switch-tenant?tenant=paseo&next=%2Fgetpaseo%2Fpaseo%2Fpull%2F11596",
+      "name": "Greptile Review",
+      "startedAt": "2026-12-01T14:51:11Z",
+      "status": "COMPLETED",
+      "workflowName": ""
+    }
+  ],
+  "resolvedThreads": [
+    {
+      "id": "PRRT_kwDOQBkEf86-FvEX",
+      "resolved": true,
+      "url": "https://github.com/getpaseo/paseo/pull/11596#discussion_r4755325727"
+    },
+    {
+      "id": "PRRT_kwDOQBkEf86-FvEj",
+      "resolved": true,
+      "url": "https://github.com/getpaseo/paseo/pull/11596#discussion_r4755325742"
+    },
+    {
+      "id": "PRRT_kwDOQBkEf86-FvEp",
+      "resolved": true,
+      "url": "https://github.com/getpaseo/paseo/pull/11596#discussion_r4755325749"
+    }
+  ],
+  "newFindings": 0
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Background offline recovery",
+  "status": "passed",
+  "message": "42-second daemon stall caused stale/unpromoted state; recovered promotion after daemon resumed without foregrounding the app."
+}

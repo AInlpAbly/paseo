@@ -1,0 +1,5 @@
+
+> @getpaseo/app@0.18.2 test
+> vitest run src/live-updates/follow.test.ts --reporter=json --outputFile=/tmp/paseo-live-updates-qa/final-smoke/tests.json
+
+JSON report written to /tmp/paseo-live-updates-qa/final-smoke/tests.json

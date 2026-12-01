@@ -1,0 +1,5 @@
+{
+  "name": "Task completes during notification permission dialog",
+  "status": "passed",
+  "message": "Denied initial host permission, followed a running task, kept the runtime dialog open while the daemon completed the task, granted permission. App retained the task menu with \u201cThis task is no longer running.\u201d and no Live Updates notification was posted."
+}
