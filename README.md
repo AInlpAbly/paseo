@@ -15,6 +15,8 @@ Latest implementation revision: `b6b0bb9e306fd00070232ce9240af935481b085c`, Pase
 
 ![Task completed while permission dialog was open](final-smoke/permission-completed-result.png)
 
+[Short product and maintenance review brief](ADOPTION.md) summarizes the decision, acceptance evidence, remaining device checks, and the plugin alternative.
+
 ## Device result and scope
 
 The requester tested the separate `sh.paseo.islandcheck` prototype on a realme phone, reported as “真我 gpt5pro”, Android 16 / realme UI 7.0. They confirmed a small **top-center capsule** and updating local test state. [Dated report and prototype APK hash](user-device-feedback.json), [prototype source](island-check-source). This establishes system support on that phone. It does not establish full Paseo integration there.
